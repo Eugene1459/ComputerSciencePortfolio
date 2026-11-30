@@ -1,11 +1,12 @@
 from django.test import TestCase
-  from django.contrib.auth.models import User
+from django.contrib.auth.models import User
 from rest_framework import status
 from rest_framework.test import APITestCase
 from rest_framework.authtoken.models import Token
 from django.urls import reverse
 
 from .models import JobApplication
+
 
 
 class JobApplicationAPITests(APITestCase):

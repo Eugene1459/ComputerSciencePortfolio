@@ -13,3 +13,4 @@ __pycache__/
 # Python cache files
 __pycache__/
 *.py[cod]
+/job-application-tracker/backend/staticfiles/
